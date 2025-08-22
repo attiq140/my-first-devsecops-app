@@ -1,0 +1,13 @@
+{
+  "name": "my-first-devsecops-app",
+  "version": "1.0.0",
+  "description": "I'm learning DevSecOps step by step!",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"No tests yet but that's okay!\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
